@@ -1,0 +1,19 @@
+def count_max(arr):
+    maximum = arr[0]
+    count = 0
+
+    for num in arr:
+        if num > maximum:
+            maximum = num
+
+    for num in arr:
+        if num == maximum:
+            count += 1
+
+    print("Maximum number :", maximum)
+    print("Occurrences :", count)
+
+
+arr = [10, 20, 30, 20, 30, 40, 40, 40]
+
+count_max(arr)
